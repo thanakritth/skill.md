@@ -1,0 +1,4 @@
+interface:
+  display_name: "รายงานภาษาอังกฤษ"
+  short_description: "English reports with evidence and author voice"
+  default_prompt: "Use $report-en to create an English report from the supplied files and rubric, with a consistent author voice, verified results and links, and visually checked deliverables."
